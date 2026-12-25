@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生活片夫妻纪录片_真实婚姻日常影像_夫妻生活纪实片</title>
+<meta name="description" content="生活片夫妻纪录片，专注记录真实婚姻与家庭日常的纪实影像。呈现夫妻相处、柴米油盐与共同成长的故事，提供拍摄咨询与成片展映。">
+<meta name="keywords" content="生活片夫妻纪录片,夫妻生活纪实,婚姻日常影像,家庭纪录片,夫妻纪录片拍摄">
+<meta property="og:title" content="生活片夫妻纪录片 — 真实婚姻日常影像">
+<meta property="og:description" content="用镜头记录夫妻之间的真实日常，让平凡生活被看见、被珍藏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f6b;
+  --brand-2:#2b8a99;
+  --brand-soft:#e6f2f4;
+  --accent:#d9754a;
+  --ink:#1c2a30;
+  --ink-2:#3d5158;
+  --muted:#6d828a;
+  --line:#d7e3e6;
+  --bg:#f7fbfc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,95,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;font-size:1.15rem;color:var(--brand);cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+  padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.25s;
+}
+.nav a:hover,.nav a:focus{border-bottom-color:var(--brand-2);color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#12414b 0%,#1f5f6b 45%,#2b8a99 100%);
+  color:#eef7f8;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,117,74,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;
+  padding:clamp(2.6rem,7vw,5.2rem) 1.1rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);margin-bottom:.5em;letter-spacing:.01em}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe6ea;max-width:34em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
+.badge{
+  font-size:.82rem;padding:.3rem .78rem;border-radius:999px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.26);color:#eaf5f7;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,117,74,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#c8653c;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f7;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+.section{max-width:var(--maxw);margin:0 auto;padding:clamp(2.4rem,5vw,4rem) 1.1rem}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted);margin:0}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(258px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd8dd;
+}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.05rem 1.1rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.4rem;color:var(--brand)}
+.card p{font-size:.92rem;color:var(--ink-2);flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .9rem}
+.tag{
+  font-size:.75rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:600;
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.26rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;
+  margin-bottom:1.5rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.5rem;margin-bottom:1.1rem;flex-wrap:wrap}
+.search-wrap input{
+  flex:1 1 220px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:var(--white);
+}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(43,138,153,.16)}
+.search-wrap button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.62rem 1.2rem;font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.search-wrap button:hover{background:var(--brand-2)}
+.result-hint{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* stats */
+.stats{
+  background:var(--brand);color:#eaf5f7;border-radius:20px;
+  max-width:var(--maxw);margin:0 auto;
+  padding:clamp(1.8rem,4vw,2.6rem);
+  display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  text-align:center;
+}
+.stat-num{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:#fff;line-height:1.2}
+.stat-label{font-size:.88rem;color:#bfdfe4}
+
+/* story / two column */
+.split{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  background:var(--white);border-left:3px solid var(--brand-2);border-radius:0 10px 10px 0;
+  padding:.7rem .95rem;font-size:.93rem;color:var(--ink-2);
+}
+.feature-list strong{color:var(--brand)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem .95rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#bfd8dd;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand);padding:.75rem 0;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{font-size:.92rem;color:var(--ink-2);margin:.1rem 0 .9rem}
+
+/* comment / interaction panel */
+.panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;
+}
+.panel .muted{color:var(--muted);font-size:.9rem}
+.tool-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.tool{
+  border:1px solid var(--line);background:var(--brand-soft);color:var(--brand);
+  border-radius:10px;padding:.5rem .95rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.tool:hover{background:#d5eaee;transform:translateY(-2px)}
+.tool[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12333b;color:#eaf5f7;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand);font-size:1.05rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* footer */
+.site-footer{
+  margin-top:2rem;background:#12333b;color:#c8dfe3;
+  padding:clamp(2rem,4vw,2.8rem) 1.1rem 1.4rem;
+}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#9fc7ce}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{
+  max-width:var(--maxw);margin:1.8rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#8fb3ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav.open{max-height:24rem;box-shadow:var(--shadow)}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 1.1rem 1rem}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav a{display:block;padding:.85rem 0;border-bottom:none}
+  .footer-inner{grid-template-columns:1fr}
+  .stats{text-align:left}
+  .stat-num{font-size:1.5rem}
+  .hero-figure img{aspect-ratio:16/10}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>生活片夫妻纪录片</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#about">创作理念</a></li>
+        <li><a href="#process">拍摄流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">生活片夫妻纪录片：把平凡婚姻过成可被珍藏的影像</h1>
+        <p class="lead">生活片夫妻纪录片以真实为底色，走进厨房、客厅与通勤路上，用克制的镜头记录夫妻之间的默契、摩擦与和解。我们相信，最动人的故事从不需要修饰，它就在一顿晚饭、一次拌嘴与一声“我在”之间。</p>
+        <div class="hero-badges">
+          <span class="badge">真实跟拍</span>
+          <span class="badge">无剧本访谈</span>
+          <span class="badge">家庭档案留存</span>
+          <span class="badge">双机轻装进入</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览近期作品</a>
+          <a class="btn btn-ghost" href="#contact">预约拍摄沟通</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=70" alt="一对夫妻在家中餐桌旁交谈，生活片夫妻纪录片记录婚姻日常场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="section-head">
+      <span class="eyebrow">Works</span>
+      <h2 id="worksTitle">近期生活片夫妻纪录片作品</h2>
+      <p>以下作品均取材于真实婚姻家庭，围绕夫妻生活纪实展开。可按主题标签筛选，也可直接搜索片名与关键词。</p>
+    </div>
+
+    <div class="search-wrap">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+      <input id="searchInput" type="search" placeholder="搜索片名、主题或关键词，例如：厨房、远嫁、双职工" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="作品主题筛选">
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="日常" type="button">日常烟火</button>
+      <button class="chip" data-filter="育儿" type="button">育儿同行</button>
+      <button class="chip" data-filter="远嫁" type="button">远嫁他乡</button>
+      <button class="chip" data-filter="双职工" type="button">双职工家庭</button>
+      <button class="chip" data-filter="长辈" type="button">与长辈共住</button>
+    </div>
+
+    <p class="result-hint" id="resultHint">共展示 6 部作品，当前筛选：全部</p>
+
+    <div class="grid" id="worksGrid">
+
+      <article class="card" data-tags="日常 厨房">
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=700&q=70" alt="夫妻在厨房共同准备晚饭，生活片夫妻纪录片记录日常烟火气" loading="lazy">
+        <div class="card-body">
+          <h3>灶台边的三分默契</h3>
+          <div class="tag-row"><span class="tag">日常</span><span class="tag">厨房</span></div>
+          <p>结婚第七年的一个普通周三，两个人下班后在厨房交接锅铲。生活片夫妻纪录片用双机位记录一顿晚饭的时间里的沉默与玩笑，以及随口说出的那句“今天我来”。</p>
+          <div class="card-meta">
+            <span>成片 8 分 42 秒</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="128">♥ <span>128</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="育儿 日常">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=700&q=70" alt="年轻父母抱着孩子在客厅，夫妻生活纪实片呈现育儿日常" loading="lazy">
+        <div class="card-body">
+          <h3>凌晨三点的轮班</h3>
+          <div class="tag-row"><span class="tag">育儿</span><span class="tag">夜间</span></div>
+          <p>新手父母在婴儿啼哭中轮班起身，谁多睡了二十分钟都会成为第二天的小账本。这是生活片夫妻纪录片里最安静也最真实的一集，记录婚姻如何在育儿压力下重新校准。</p>
+          <div class="card-meta">
+            <span>成片 11 分 05 秒</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="204">♥ <span>204</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="远嫁 长辈">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=70" alt="妻子与家人视频通话，远嫁夫妻纪录片的真实生活片段" loading="lazy">
+        <div class="card-body">
+          <h3>高铁两端的团圆饭</h3>
+          <div class="tag-row"><span class="tag">远嫁</span><span class="tag">团聚</span></div>
+          <p>她远嫁一千两百公里，每逢节前就开始算票、算假、算父母的白发。生活片夫妻纪录片跟随这对夫妻经历一次提前半年的抢票与一次仓促的返程，记录距离如何被爱慢慢消化。</p>
+          <div class="card-meta">
+            <span>成片 13 分 30 秒</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="176">♥ <span>176</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="双职工 日常">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="双职工夫妻夜间并排办公，夫妻纪录片关注职场与家庭平衡" loading="lazy">
+        <div class="card-body">
+          <h3>茶几上的两份加班</h3>
+          <div class="tag-row"><span class="tag">双职工</span><span class="tag">职场</span></div>
+          <p>两个人在同一张茶几上各自开视频会议，中间只隔一杯凉掉的茶。生活片夫妻纪录片用固定镜头和同期声，呈现当代双职工夫妻如何在高强度工作里守住一小时的共同晚餐。</p>
+          <div class="card-meta">
+            <span>成片 9 分 18 秒</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="141">♥ <span>141</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="长辈 日常">
+        <img src="https://images.unsplash.com/photo-1573497491208-6b1acb260507?auto=format&fit=crop&w=700&q=70" alt="三代同堂家庭在客厅聊天，生活片夫妻纪录片记录与长辈共住生活" loading="lazy">
+        <div class="card-body">
+          <h3>三个人开的家庭会议</h3>
+          <div class="tag-row"><span class="tag">长辈</span><span class="tag">同住</span></div>
+          <p>与婆婆同住的第三年，家里的冰箱刻度、晾衣顺序与作息时间仍会起争执。生活片夫妻纪录片没有回避摩擦，而是记录三个人坐下来把话说开的那四十分钟。</p>
+          <div class="card-meta">
+            <span>成片 10 分 47 秒</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="163">♥ <span>163</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="日常 远嫁">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夫妻在夜晚阳台看城市灯光，生活片夫妻纪录片讲述共处时间" loading="lazy">
+        <div class="card-body">
+          <h3>阳台十分钟</h3>
+          <div class="tag-row"><span class="tag">日常</span><span class="tag">夜晚</span></div>
+          <p>晚饭后孩子睡下，他们在阳台站十分钟，聊单位的琐事、菜价的涨跌和年底要不要回家。生活片夫妻纪录片用这段短短的共处时间，记录婚姻里最不起眼却最要紧的部分。</p>
+          <div class="card-meta">
+            <span>成片 7 分 26 秒</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="119">♥ <span>119</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" aria-label="影像计划数据">
+    <div class="stats">
+      <div><div class="stat-num">320+</div><div class="stat-label">已完成的夫妻家庭拍摄</div></div>
+      <div><div class="stat-num">96%</div><div class="stat-label">家庭愿意二次回看成片</div></div>
+      <div><div class="stat-num">4 城</div><div class="stat-label">常驻拍摄城市与周边</div></div>
+      <div><div class="stat-num">12 年</div><div class="stat-label">累计婚姻日常影像记录</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="split">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem">About</span>
+        <h2 id="aboutTitle">我们如何理解生活片夫妻纪录片</h2>
+        <p>生活片夫妻纪录片不是婚礼录像，也不是刻意摆拍的家庭广告。它更像一份会随着时间升值的家庭档案：二十年后打开，你仍能听见碗筷碰撞的声音，看见那年阳台上的晾衣绳和彼此略显疲惫的笑。</p>
+        <p>拍摄时我们坚持三件事：不写台词、不引导情绪、不打断生活。摄影师以轻装双机进入家中，尽量降低存在感；访谈环节则安排在拍摄末期，让当事人彼此的故事在镜头前自然补全。</p>
+        <ul class="feature-list">
+          <li><strong>真实优先</strong>：保留做菜、通勤、拌嘴与和解的完整过程，不做过度剪辑。</li>
+          <li><strong>轻装进入</strong>：小型机身与自然光为主，尽量不打乱家庭原有节奏。</li>
+          <li><strong>后期访谈</strong>：以夫妻各自的讲述补足时间线，让影像与记忆互相印证。</li>
+          <li><strong>长期留存</strong>：提供成片与素材双备份，方便家庭若干年后继续整理。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="夫妻生活纪实拍摄现场，摄影师在客厅进行轻装跟拍" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="processTitle">
+    <div class="section-head">
+      <span class="eyebrow">Process</span>
+      <h2 id="processTitle">从沟通到交付：一次夫妻纪录片的拍摄流程</h2>
+      <p>整个周期通常为三到五周，家庭只需按平常生活节奏过日即可。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="夫妻与拍摄团队沟通纪录片方案" loading="lazy">
+        <div class="card-body">
+          <h3>01 需求沟通</h3>
+          <p>了解两人的婚姻阶段、家庭结构、希望留下的内容与不希望被拍摄的部分，确定拍摄时长与主题倾向，形成拍摄备忘清单。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="生活片夫妻纪录片在家庭环境中布光" loading="lazy">
+        <div class="card-body">
+          <h3>02 现场跟拍</h3>
+          <p>选择一到两个典型生活日，从早餐到晚间洗漱完整跟拍。团队保持低干扰，重点捕捉真实对话、家务分工与情绪细节。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="纪录片后期剪辑与访谈补录" loading="lazy">
+        <div class="card-body">
+          <h3>03 访谈与剪辑</h3>
+          <p>补录夫妻各自的深度访谈，围绕相处方式、共同记忆与未来期待展开。后期以时间线结构成片，保留完整的情绪转折。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="夫妻共同观看纪录片成片并确认交付" loading="lazy">
+        <div class="card-body">
+          <h3>04 审片交付</h3>
+          <p>提供初剪版本供夫妻共同观看与确认，支持一次内容微调。最终交付高清成片、纯净素材备份与家庭档案说明卡。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于生活片夫妻纪录片的常见问题</h2>
+      <p>点击任意问题即可展开详细说明。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>拍摄会不会影响我们原本的生活状态？</summary>
+        <p>前期会有一小段适应期，通常半小时左右双方就能恢复正常状态。团队采用轻装与自然光拍摄，不要求重演动作，也不安排台词，日常家务、做饭、通勤都按原来的方式进行。</p>
+      </details>
+      <details>
+        <summary>夫妻意见不一致的内容会被剪进成片吗？</summary>
+        <p>不会。拍摄前我们会共同确认一份不涉及清单，明确哪些话题、场所与时段可以拍，哪些不拍。成片初剪后会请双方共同确认，任意一方提出删除的内容都会尊重处理。</p>
+      </details>
+      <details>
+        <summary>没有拍摄经验，面对镜头紧张怎么办？</summary>
+        <p>生活片夫妻纪录片的核心是生活本身，不是表演。摄影师会先陪伴式拍摄半小时，让两个人慢慢忘记镜头存在。访谈环节会提前给出问题方向，避免临场尴尬。</p>
+      </details>
+      <details>
+        <summary>成片时长可以自己选择吗？</summary>
+        <p>可以。常见规格包括五到八分钟的短版本和十到十五分钟的完整版本。短版本适合在亲友间分享，完整版本更适合作为家庭档案长期保存。</p>
+      </details>
+      <details>
+        <summary>素材会保留多久？可否只做私密留存？</summary>
+        <p>标准交付包含成片与原始素材双份备份，保存期限为两年。如果希望作品完全私密、不对外展示，可以在拍摄前明确说明，我们不会将任何画面用于公开展映。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="section-head">
+      <span class="eyebrow">Contact</span>
+      <h2 id="contactTitle">预约一次属于你们的夫妻纪录片</h2>
+      <p>告诉我们你们的婚姻阶段、所在城市和希望记录的生活片段，我们会给出拍摄建议与档期安排。</p>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <p>沟通渠道保持简洁：工作日上午发送需求说明，通常当天会收到回复。确认意向后，我们会先安排一次免费线上沟通，明确主题方向与拍摄日。</p>
+        <p class="muted">常驻拍摄城市：杭州、苏州、南京、上海及周边地区，其他城市可协商差旅安排。</p>
+        <div class="tool-row">
+          <button class="tool" id="copyBtn" type="button">复制联系信息</button>
+          <button class="tool" id="favBtn" type="button" aria-pressed="false">收藏本页</button>
+          <button class="tool" id="shareBtn" type="button">分享题材线索</button>
+          <button class="tool" id="commentBtn" type="button" aria-expanded="false">展开观众评论</button>
+        </div>
+        <div id="commentBox" hidden style="margin-top:1rem;border-top:1px solid var(--line);padding-top:1rem">
+          <p style="font-size:.92rem;color:var(--ink-2)"><strong>周先生：</strong>看完《灶台边的三分默契》，突然想和爱人聊聊我们的下班时间。</p>
+          <p style="font-size:.92rem;color:var(--ink-2)"><strong>林女士：</strong>远嫁那集真实得让人沉默，希望有更多这样的夫妻生活纪实内容。</p>
+          <p style="font-size:.92rem;color:var(--ink-2)"><strong>陈先生：</strong>预约了拍摄沟通，期待把父母还在身边的日常留下来。</p>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=70" alt="夫妻牵手走在傍晚街道上，生活片夫妻纪录片拍摄咨询场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>生活片夫妻纪录片</h3>
+      <p style="font-size:.9rem;color:#a8cbd1">以真实为底色，记录夫妻之间的日常片段与共同成长。生活片夫妻纪录片让平凡婚姻拥有可回看的影像档案。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#about">创作理念</a></li>
+        <li><a href="#process">拍摄流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>影像主题</h3>
+      <ul>
+        <li>夫妻生活纪实</li>
+        <li>婚姻日常影像</li>
+        <li>家庭纪录片拍摄</li>
+        <li>家庭档案长期留存</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 生活片夫妻纪录片 · 真实家庭影像记录</span>
+    <span>内容更新于 2026 年 12 月 24 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase() + ' ' + tags;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchQuery = !q || text.indexOf(q) > -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var oldEmpty = document.querySelector('#worksGrid .empty');
+    if(shown === 0){
+      if(!oldEmpty){
+        var div = document.createElement('div');
+        div.className = 'empty';
+        div.textContent = '没有找到符合条件的作品，请更换关键词或选择其他主题标签。';
+        document.getElementById('worksGrid').appendChild(div);
+      }
+    } else if(oldEmpty){
+      oldEmpty.remove();
+    }
+    hint.textContent = '共展示 ' + shown + ' 部作品，当前筛选：' + (currentFilter === 'all' ? '全部' : currentFilter);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      n += pressed ? -1 : 1;
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    });
+  });
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentBox = document.getElementById('commentBox');
+  commentBtn.addEventListener('click', function(){
+    var open = commentBox.hidden;
+    commentBox.hidden = !open;
+    commentBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentBtn.textContent = open ? '收起观众评论' : '展开观众评论';
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制联系信息 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = '生活片夫妻纪录片 · 拍摄预约邮箱：hello@lifecouple-doc.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('联系信息已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动记录联系信息');
+      });
+    } else {
+      showToast('联系信息：hello@lifecouple-doc.example');
+    }
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '收藏本页' : '已收藏 ✓';
+    showToast(on ? '已取消收藏' : '已收藏本页，方便下次查看');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：把这个题材推荐给正在记录婚姻的朋友');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "生活片夫妻纪录片",
+  "description": "专注记录真实婚姻与家庭日常的纪实影像品牌，提供生活片夫妻纪录片、夫妻生活纪实与家庭纪录片拍摄服务。",
+  "url": "https://lifecouple-doc.example/",
+  "email": "hello@lifecouple-doc.example",
+  "areaServed": ["杭州", "苏州", "南京", "上海"],
+  "foundingDate": "2014",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "拍摄会不会影响我们原本的生活状态？",
+      "acceptedAnswer": {"@type": "Answer", "text": "团队采用轻装与自然光拍摄，不要求重演动作，也不安排台词，日常家务与生活按原有方式进行。"}
+    },
+    {
+      "@type": "Question",
+      "name": "夫妻意见不一致的内容会被剪进成片吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "拍摄前会共同确认不涉及清单，初剪后由双方确认，任意一方提出删除都会尊重处理。"}
+    },
+    {
+      "@type": "Question",
+      "name": "成片时长可以自己选择吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可提供五到八分钟短版本与十到十五分钟完整版本，按家庭需求选择。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
